@@ -3,7 +3,18 @@ entries:
   elasticsearch:
   - apiVersion: v2
     appVersion: 9.5.5
-    created: "2026-12-01T06:30:22.008053483Z"
+    created: "2026-12-02T14:04:40.802610304Z"
+    description: Elasticsearch on Platta OpenShift (ARO), managed by the ECK operator,
+      with Platta service TLS
+    digest: 4d41c132698c764353241083cefebb2c7c9acce07a769c26a25a904f319d3116
+    name: elasticsearch
+    type: application
+    urls:
+    - https://City-of-Helsinki.github.io/coh-helm-repo/elasticsearch/elasticsearch-0.5.0.tgz
+    version: 0.5.0
+  - apiVersion: v2
+    appVersion: 9.5.5
+    created: "2026-12-02T14:04:40.801191869Z"
     description: Elasticsearch on Platta OpenShift (ARO), managed by the ECK operator,
       with Platta service TLS
     digest: df30fb6c7f37123fa020e03468f1aff4bdb0222cb7827887badb7b644811a173
@@ -14,7 +25,7 @@ entries:
     version: 0.4.0
   - apiVersion: v2
     appVersion: 9.5.5
-    created: "2026-12-01T06:30:22.007181169Z"
+    created: "2026-12-02T14:04:40.800370187Z"
     description: Elasticsearch on Platta OpenShift (ARO), managed by the ECK operator,
       with Platta service TLS
     digest: 8deb43844faa1bed77365c769fd998ec8aba6548d6a70e0671260dcdec626914
@@ -25,7 +36,7 @@ entries:
     version: 0.3.1
   - apiVersion: v2
     appVersion: 9.5.5
-    created: "2026-12-01T06:30:22.006476675Z"
+    created: "2026-12-02T14:04:40.799734562Z"
     description: Elasticsearch on Platta OpenShift (ARO), managed by the ECK operator,
       with Platta service TLS
     digest: ba2641ee42d9d8e40a946142bbff2095e6ff991a74d0fc0e91ebe87e58c96b42
@@ -36,7 +47,7 @@ entries:
     version: 0.3.0
   - apiVersion: v2
     appVersion: 9.5.5
-    created: "2026-12-01T06:30:22.005527327Z"
+    created: "2026-12-02T14:04:40.799069704Z"
     description: Elasticsearch on Platta OpenShift (ARO), managed by the ECK operator,
       with Platta service TLS
     digest: 899c19f2b844f74268c8c3670e8c5669837340699d837effa483f5960774c786
@@ -47,7 +58,7 @@ entries:
     version: 0.2.0
   - apiVersion: v2
     appVersion: 9.5.5
-    created: "2026-12-01T06:30:22.004558881Z"
+    created: "2026-12-02T14:04:40.798589136Z"
     description: Elasticsearch on Platta OpenShift (ARO), managed by the ECK operator,
       with Platta service TLS
     digest: 1276d901f3353867ace7efb30df4ccb3871cdd3b87e2a9823b10e9fafae96d5e
@@ -59,7 +70,7 @@ entries:
   helfi-proxy-nginx:
   - apiVersion: v2
     appVersion: "1.26"
-    created: "2026-12-01T06:30:22.009194995Z"
+    created: "2026-12-02T14:04:40.803699922Z"
     description: 'Nginx proxy chart for hel.fi services. Supports two roles via .Values.type:    receiver   -
       helfi-nginx, serves Drupal compositing for a specific domain   dispatcher -
       thin router, owns the public route and fans out to receivers '
@@ -71,7 +82,7 @@ entries:
     version: 1.2.0
   - apiVersion: v2
     appVersion: "1.26"
-    created: "2026-12-01T06:30:22.008594996Z"
+    created: "2026-12-02T14:04:40.803161859Z"
     description: 'Nginx proxy chart for hel.fi services. Supports two roles via .Values.type:    receiver   -
       helfi-nginx, serves Drupal compositing for a specific domain   dispatcher -
       thin router, owns the public route and fans out to receivers '
@@ -83,7 +94,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: "1.26"
-    created: "2026-12-01T06:30:22.012508814Z"
+    created: "2026-12-02T14:04:40.806045419Z"
     description: 'Nginx proxy chart for hel.fi services. Supports two roles via .Values.type:   receiver   -
       helfi-nginx, serves Drupal compositing for a specific domain   dispatcher -
       thin router, owns the public route and fans out to receivers '
@@ -95,7 +106,7 @@ entries:
     version: v1.0.14
   - apiVersion: v2
     appVersion: "1.26"
-    created: "2026-12-01T06:30:22.011967662Z"
+    created: "2026-12-02T14:04:40.805602853Z"
     description: 'Nginx proxy chart for hel.fi services. Supports two roles via .Values.type:   receiver   -
       helfi-nginx, serves Drupal compositing for a specific domain   dispatcher -
       thin router, owns the public route and fans out to receivers '
@@ -107,7 +118,7 @@ entries:
     version: v1.0.13
   - apiVersion: v2
     appVersion: "1.26"
-    created: "2026-12-01T06:30:22.011123455Z"
+    created: "2026-12-02T14:04:40.805193091Z"
     description: 'Nginx proxy chart for hel.fi services. Supports two roles via .Values.type:   receiver   -
       helfi-nginx, serves Drupal compositing for a specific domain   dispatcher -
       thin router, owns the public route and fans out to receivers '
@@ -119,7 +130,7 @@ entries:
     version: v1.0.12
   - apiVersion: v2
     appVersion: "1.26"
-    created: "2026-12-01T06:30:22.010444388Z"
+    created: "2026-12-02T14:04:40.804831499Z"
     description: 'Nginx proxy chart for hel.fi services. Supports two roles via .Values.type:   receiver   -
       helfi-nginx, serves Drupal compositing for a specific domain   dispatcher -
       thin router, owns the public route and fans out to receivers '
@@ -131,7 +142,7 @@ entries:
     version: v1.0.11
   - apiVersion: v2
     appVersion: "1.26"
-    created: "2026-12-01T06:30:22.01002735Z"
+    created: "2026-12-02T14:04:40.804444739Z"
     description: 'Nginx proxy chart for hel.fi services. Supports two roles via .Values.type:   receiver   -
       helfi-nginx, serves Drupal compositing for a specific domain   dispatcher -
       thin router, owns the public route and fans out to receivers '
@@ -143,7 +154,7 @@ entries:
     version: v1.0.10
   - apiVersion: v2
     appVersion: "1.26"
-    created: "2026-12-01T06:30:22.015684443Z"
+    created: "2026-12-02T14:04:40.809924704Z"
     description: 'Nginx proxy chart for hel.fi services. Supports two roles via .Values.type:   receiver   -
       helfi-nginx, serves Drupal compositing for a specific domain   dispatcher -
       thin router, owns the public route and fans out to receivers '
@@ -155,7 +166,7 @@ entries:
     version: v1.0.9
   - apiVersion: v2
     appVersion: "1.26"
-    created: "2026-12-01T06:30:22.015292041Z"
+    created: "2026-12-02T14:04:40.809555186Z"
     description: 'Nginx proxy chart for hel.fi services. Supports two roles via .Values.type:   receiver   -
       helfi-nginx, serves Drupal compositing for a specific domain   dispatcher -
       thin router, owns the public route and fans out to receivers '
@@ -167,7 +178,7 @@ entries:
     version: v1.0.8
   - apiVersion: v2
     appVersion: "1.26"
-    created: "2026-12-01T06:30:22.014891958Z"
+    created: "2026-12-02T14:04:40.809185888Z"
     description: 'Nginx proxy chart for hel.fi services. Supports two roles via .Values.type:   receiver   -
       helfi-nginx, serves Drupal compositing for a specific domain   dispatcher -
       thin router, owns the public route and fans out to receivers '
@@ -179,7 +190,7 @@ entries:
     version: v1.0.7
   - apiVersion: v2
     appVersion: "1.26"
-    created: "2026-12-01T06:30:22.014507318Z"
+    created: "2026-12-02T14:04:40.808809641Z"
     description: 'Nginx proxy chart for hel.fi services. Supports two roles via .Values.type:   receiver   -
       helfi-nginx, serves Drupal compositing for a specific domain   dispatcher -
       thin router, owns the public route and fans out to receivers '
@@ -191,7 +202,7 @@ entries:
     version: v1.0.6
   - apiVersion: v2
     appVersion: "1.26"
-    created: "2026-12-01T06:30:22.014120715Z"
+    created: "2026-12-02T14:04:40.808433579Z"
     description: 'Nginx proxy chart for hel.fi services. Supports two roles via .Values.type:   receiver   -
       helfi-nginx, serves Drupal compositing for a specific domain   dispatcher -
       thin router, owns the public route and fans out to receivers '
@@ -203,7 +214,7 @@ entries:
     version: v1.0.5
   - apiVersion: v2
     appVersion: "1.26"
-    created: "2026-12-01T06:30:22.0137267Z"
+    created: "2026-12-02T14:04:40.808072427Z"
     description: 'Nginx proxy chart for hel.fi services. Supports two roles via .Values.type:   receiver   -
       helfi-nginx, serves Drupal compositing for a specific domain   dispatcher -
       thin router, owns the public route and fans out to receivers '
@@ -215,7 +226,7 @@ entries:
     version: v1.0.4
   - apiVersion: v2
     appVersion: "1.26"
-    created: "2026-12-01T06:30:22.013329031Z"
+    created: "2026-12-02T14:04:40.807600199Z"
     description: 'Nginx proxy chart for hel.fi services. Supports two roles via .Values.type:   receiver   -
       helfi-nginx, serves Drupal compositing for a specific domain   dispatcher -
       thin router, owns the public route and fans out to receivers '
@@ -227,7 +238,7 @@ entries:
     version: v1.0.3
   - apiVersion: v2
     appVersion: "1.26"
-    created: "2026-12-01T06:30:22.012938772Z"
+    created: "2026-12-02T14:04:40.806407806Z"
     description: 'Nginx proxy chart for hel.fi services. Supports two roles via .Values.type:   receiver   -
       helfi-nginx, serves Drupal compositing for a specific domain   dispatcher -
       thin router, owns the public route and fans out to receivers '
@@ -239,7 +250,7 @@ entries:
     version: v1.0.2
   - apiVersion: v2
     appVersion: "1.26"
-    created: "2026-12-01T06:30:22.009596401Z"
+    created: "2026-12-02T14:04:40.804068521Z"
     description: 'Nginx proxy chart for hel.fi services. Supports two roles via .Values.type:   receiver   -
       helfi-nginx, serves Drupal compositing for a specific domain   dispatcher -
       thin router, owns the public route and fans out to receivers '
@@ -252,7 +263,7 @@ entries:
   mailpit-openshift:
   - apiVersion: v2
     appVersion: 1.30.0
-    created: "2026-12-01T06:30:22.018128222Z"
+    created: "2026-12-02T14:04:40.811598196Z"
     dependencies:
     - alias: mailpit
       name: mailpit
@@ -277,7 +288,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: 1.30.0
-    created: "2026-12-01T06:30:22.019832018Z"
+    created: "2026-12-02T14:04:40.813810212Z"
     dependencies:
     - alias: mailpit
       name: mailpit
@@ -303,7 +314,7 @@ entries:
   nginx-standard:
   - apiVersion: v2
     appVersion: "1.24"
-    created: "2026-12-01T06:30:22.049547652Z"
+    created: "2026-12-02T14:04:40.842624632Z"
     description: Standardized NGINX deployment for OpenShift platform
     digest: de1dd24e0c821d31b868df480f80f99a9d1bb8eec3adc2f7d322b279cde70f65
     name: nginx-standard
@@ -313,7 +324,7 @@ entries:
     version: v9.9.0
   - apiVersion: v2
     appVersion: "1.24"
-    created: "2026-12-01T06:30:22.048375263Z"
+    created: "2026-12-02T14:04:40.84074515Z"
     description: Standardized NGINX deployment for OpenShift platform
     digest: c170251bd26e9cf0ea8b09ec75180a4a9e26087c2b86e05df5ee72ff470b5da1
     name: nginx-standard
@@ -323,7 +334,7 @@ entries:
     version: v8.2.0
   - apiVersion: v2
     appVersion: "1.24"
-    created: "2026-12-01T06:30:22.047298897Z"
+    created: "2026-12-02T14:04:40.83976455Z"
     description: Standardized NGINX deployment for OpenShift platform
     digest: 35251b1f963aae63b4f5d7783290acad93ac3441d47414c032e4f98accc24fba
     name: nginx-standard
@@ -333,7 +344,7 @@ entries:
     version: v8.1.0
   - apiVersion: v2
     appVersion: "1.24"
-    created: "2026-12-01T06:30:22.026321471Z"
+    created: "2026-12-02T14:04:40.820229857Z"
     description: Standardized NGINX deployment for OpenShift platform
     digest: 69aac68712bb44d0510b36bca9e02a441c65cba59ccfbf92dee1d82f71d5e9aa
     name: nginx-standard
@@ -343,7 +354,7 @@ entries:
     version: 1.4.0
   - apiVersion: v2
     appVersion: "1.24"
-    created: "2026-12-01T06:30:22.024866994Z"
+    created: "2026-12-02T14:04:40.818724198Z"
     description: Standardized NGINX deployment for OpenShift platform
     digest: 55061e7e594cfdeb84bfbb3cff26dbabf6aceb39cb388c52237e2954a83d96f6
     name: nginx-standard
@@ -353,7 +364,7 @@ entries:
     version: 1.3.0
   - apiVersion: v2
     appVersion: "1.24"
-    created: "2026-12-01T06:30:22.023429273Z"
+    created: "2026-12-02T14:04:40.816561701Z"
     description: Standardized NGINX deployment for OpenShift platform
     digest: 713a5aa43f3bc16d457443d91398e587837817685164fd87705d7bde8dc69250
     name: nginx-standard
@@ -363,7 +374,7 @@ entries:
     version: 1.2.0
   - apiVersion: v2
     appVersion: "1.24"
-    created: "2026-12-01T06:30:22.021277111Z"
+    created: "2026-12-02T14:04:40.815167833Z"
     description: Standardized NGINX deployment for OpenShift platform
     digest: e25db301c43ec4f9a7d6bbeb326de8d5be1fee30d6f40a8b448301f864010aae
     name: nginx-standard
@@ -373,7 +384,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: "1.24"
-    created: "2026-12-01T06:30:22.035194809Z"
+    created: "2026-12-02T14:04:40.828092491Z"
     description: Standardized NGINX deployment for OpenShift platform
     digest: fab17664f76ae91e13038befff39ef13d398b04c54097a6cd0bdcdcddd41fc70
     name: nginx-standard
@@ -383,7 +394,7 @@ entries:
     version: v1.0.13
   - apiVersion: v2
     appVersion: "1.24"
-    created: "2026-12-01T06:30:22.033841853Z"
+    created: "2026-12-02T14:04:40.826902182Z"
     description: Standardized NGINX deployment for OpenShift platform
     digest: 7f3daceeb9be59e62c355b68c60a1d91fc2f6c2bb4e3e66f13a40b2a9f54ac1d
     name: nginx-standard
@@ -393,7 +404,7 @@ entries:
     version: v1.0.12
   - apiVersion: v2
     appVersion: "1.24"
-    created: "2026-12-01T06:30:22.032065343Z"
+    created: "2026-12-02T14:04:40.825702421Z"
     description: Standardized NGINX deployment for OpenShift platform
     digest: a5ddd20fd608a41ce83c9fe55ba4e0012900c1ad446a1da569b1681ce8235326
     name: nginx-standard
@@ -403,7 +414,7 @@ entries:
     version: v1.0.11
   - apiVersion: v2
     appVersion: "1.24"
-    created: "2026-12-01T06:30:22.030771855Z"
+    created: "2026-12-02T14:04:40.824482144Z"
     description: Standardized NGINX deployment for OpenShift platform
     digest: dc7fdac0439c328d365e280555203ce1c694dcde518aef26a6a47844c4615124
     name: nginx-standard
@@ -413,7 +424,7 @@ entries:
     version: v1.0.10
   - apiVersion: v2
     appVersion: "1.24"
-    created: "2026-12-01T06:30:22.046246296Z"
+    created: "2026-12-02T14:04:40.838785577Z"
     description: Standardized NGINX deployment for OpenShift platform
     digest: 7b538294890169a73ea5a79a4c7e90e7aa7e39ed393772ee21fea2917f49eeef
     name: nginx-standard
@@ -423,7 +434,7 @@ entries:
     version: v1.0.9
   - apiVersion: v2
     appVersion: "1.24"
-    created: "2026-12-01T06:30:22.044418696Z"
+    created: "2026-12-02T14:04:40.837565465Z"
     description: Standardized NGINX deployment for OpenShift platform
     digest: 12a0fc4c3207c8e4ef118bfeb5496f9e84be42621791dfc1f17ab1b99a395136
     name: nginx-standard
@@ -433,7 +444,7 @@ entries:
     version: v1.0.8
   - apiVersion: v2
     appVersion: "1.24"
-    created: "2026-12-01T06:30:22.043156845Z"
+    created: "2026-12-02T14:04:40.836322357Z"
     description: Standardized NGINX deployment for OpenShift platform
     digest: 0e3079750246ef38c23298a2e7705bb6328f9f39af75bc9e540326b1b437076d
     name: nginx-standard
@@ -443,7 +454,7 @@ entries:
     version: v1.0.7
   - apiVersion: v2
     appVersion: "1.24"
-    created: "2026-12-01T06:30:22.041955364Z"
+    created: "2026-12-02T14:04:40.834517533Z"
     description: Standardized NGINX deployment for OpenShift platform
     digest: f63f96d0e3a0b0a38b19dc6f4b3bb63866dc2a9ad37d596462aa5877449fd9c6
     name: nginx-standard
@@ -453,7 +464,7 @@ entries:
     version: v1.0.6
   - apiVersion: v2
     appVersion: "1.24"
-    created: "2026-12-01T06:30:22.04071227Z"
+    created: "2026-12-02T14:04:40.83335843Z"
     description: Standardized NGINX deployment for OpenShift platform
     digest: b645abf945b147c3769a75d0fd9c6e513737df86c6a699f8781d3d1bfc6742ea
     name: nginx-standard
@@ -463,7 +474,7 @@ entries:
     version: v1.0.5
   - apiVersion: v2
     appVersion: "1.24"
-    created: "2026-12-01T06:30:22.039461025Z"
+    created: "2026-12-02T14:04:40.83221516Z"
     description: Standardized NGINX deployment for OpenShift platform
     digest: 4892d5d8920d2a3b37af96a59a76ef08e417d9112ed7267338aa353ead79b7e6
     name: nginx-standard
@@ -473,7 +484,7 @@ entries:
     version: v1.0.4
   - apiVersion: v2
     appVersion: "1.24"
-    created: "2026-12-01T06:30:22.037615589Z"
+    created: "2026-12-02T14:04:40.831040286Z"
     description: Standardized NGINX deployment for OpenShift platform
     digest: 87744e7a8f9ef345fe05e36f302d861cefa294fecd61e5fbe5abea4a030b4cfe
     name: nginx-standard
@@ -483,7 +494,7 @@ entries:
     version: v1.0.3
   - apiVersion: v2
     appVersion: "1.24"
-    created: "2026-12-01T06:30:22.036407697Z"
+    created: "2026-12-02T14:04:40.829606015Z"
     description: Standardized NGINX deployment for OpenShift platform
     digest: 3aeb350d40dd2cfb56ce0395fcb33314f4ba590d898067e470f2ca6b7f547447
     name: nginx-standard
@@ -493,7 +504,7 @@ entries:
     version: v1.0.2
   - apiVersion: v2
     appVersion: "1.24"
-    created: "2026-12-01T06:30:22.029505908Z"
+    created: "2026-12-02T14:04:40.822567376Z"
     description: Standardized NGINX deployment for OpenShift platform
     digest: 35fc5e9ec72462385b3bb920296db25b9c05183ee5b4d8140bd5615e79c7e56a
     name: nginx-standard
@@ -503,7 +514,7 @@ entries:
     version: v1.0.1
   - apiVersion: v2
     appVersion: "1.24"
-    created: "2026-12-01T06:30:22.028260502Z"
+    created: "2026-12-02T14:04:40.821408117Z"
     description: Standardized NGINX deployment for OpenShift platform
     digest: a5d64df6134ab0e099325c910b2029522eae07ea2b970847817ec82d6abca10b
     name: nginx-standard
@@ -514,7 +525,7 @@ entries:
   redis-cluster:
   - apiVersion: v2
     appVersion: 7.2.11
-    created: "2026-12-01T06:30:22.054136221Z"
+    created: "2026-12-02T14:04:40.846266743Z"
     description: A highly available Redis cluster with Sentinel for automatic failover
     digest: 681ac758c6726af1e54044d0186f576fabfd676be4c2c274e2901b967d4af6e9
     name: redis-cluster
@@ -524,7 +535,7 @@ entries:
     version: 1.3.0
   - apiVersion: v2
     appVersion: 7.2.11
-    created: "2026-12-01T06:30:22.0534071Z"
+    created: "2026-12-02T14:04:40.84557226Z"
     description: A highly available Redis cluster with Sentinel for automatic failover
     digest: bfd919d241a50e909f475140f9a3997f4fba6f2dd7241cf9f4cb6496d4812c22
     name: redis-cluster
@@ -534,7 +545,7 @@ entries:
     version: 1.2.0
   - apiVersion: v2
     appVersion: 7.2.11
-    created: "2026-12-01T06:30:22.05267193Z"
+    created: "2026-12-02T14:04:40.844913616Z"
     description: A highly available Redis cluster with Sentinel for automatic failover
     digest: ec913647fe7df59250e9cbc9862977b9ac030efbc887f832e4c2932cb2bf59a7
     name: redis-cluster
@@ -544,7 +555,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: 7.2.11
-    created: "2026-12-01T06:30:22.056018983Z"
+    created: "2026-12-02T14:04:40.848738606Z"
     description: A highly available Redis cluster with Sentinel for automatic failover
     digest: 5d1a4e703507257e40aaa3d9e04ee4f537fd4ca9dd8c58f3513929de1ae98548
     name: redis-cluster
@@ -554,7 +565,7 @@ entries:
     version: v1.0.2
   - apiVersion: v2
     appVersion: "7.0"
-    created: "2026-12-01T06:30:22.055381107Z"
+    created: "2026-12-02T14:04:40.848125846Z"
     description: A highly available Redis cluster with Sentinel for automatic failover
     digest: 79c22ac3e3d52dc75f0fe76d001c25b40fa6273e0fd3c92083c3a01c12e9a0b6
     name: redis-cluster
@@ -564,7 +575,7 @@ entries:
     version: v1.0.1
   - apiVersion: v2
     appVersion: "7.0"
-    created: "2026-12-01T06:30:22.054737082Z"
+    created: "2026-12-02T14:04:40.847285099Z"
     description: A highly available Redis cluster with Sentinel for automatic failover
     digest: ea982ec1ed452eb7963ed1df1aaf61105dc3bf2ddf3763b9587101140937ee48
     name: redis-cluster
@@ -574,7 +585,7 @@ entries:
     version: v1.0.0
   - apiVersion: v2
     appVersion: "7.0"
-    created: "2026-12-01T06:30:22.051974776Z"
+    created: "2026-12-02T14:04:40.844296428Z"
     description: A highly available Redis cluster with Sentinel for automatic failover
     digest: 5d7fbf1e73b7b763170be8bbf309c77fec34a40f5fe7e2e66fd3abafe10309ba
     name: redis-cluster
@@ -584,7 +595,7 @@ entries:
     version: 0.9.2
   - apiVersion: v2
     appVersion: "7.0"
-    created: "2026-12-01T06:30:22.050816233Z"
+    created: "2026-12-02T14:04:40.843897902Z"
     description: A highly available Redis cluster with Sentinel for automatic failover
     digest: 358c3f008b27feca3cac03de69df0ad980f6e3a81c9878833b499ee0bb6aa4fd
     name: redis-cluster
@@ -594,7 +605,7 @@ entries:
     version: 0.9.0
   - apiVersion: v2
     appVersion: "7.0"
-    created: "2026-12-01T06:30:22.050394958Z"
+    created: "2026-12-02T14:04:40.843466029Z"
     description: A highly available Redis cluster with Sentinel for automatic failover
     digest: f975b8ebe47be3fdca0aec39be02941c9e6fe5b914113be06d1b07f6fb173902
     name: redis-cluster
@@ -604,7 +615,7 @@ entries:
     version: 0.8.2
   - apiVersion: v2
     appVersion: "7.0"
-    created: "2026-12-01T06:30:22.049966152Z"
+    created: "2026-12-02T14:04:40.843064654Z"
     description: A highly available Redis cluster with Sentinel for automatic failover
     digest: 2f390fc863d803e4ccd058c49d00c67ffd6e4d6370357c17dc559f1c2da8f22e
     name: redis-cluster
@@ -615,7 +626,7 @@ entries:
   varnish-drupal:
   - apiVersion: v2
     appVersion: stable-6.0
-    created: "2026-12-01T06:30:22.059299262Z"
+    created: "2026-12-02T14:04:40.851148012Z"
     description: Varnish HTTP cache for Drupal on OpenShift (kube-httpcache)
     digest: 64768b6830ea189c820c953ac97b838af0fbeabfc2a188877c3b9d02ef350ef1
     name: varnish-drupal
@@ -625,7 +636,7 @@ entries:
     version: 1.3.0
   - apiVersion: v2
     appVersion: stable-6.0
-    created: "2026-12-01T06:30:22.058708987Z"
+    created: "2026-12-02T14:04:40.850619005Z"
     description: Varnish HTTP cache for Drupal on OpenShift (kube-httpcache)
     digest: 84228c9e4cd21f9e63e5f918139780df84593ef07e258301fd4930560e5a1c71
     name: varnish-drupal
@@ -635,7 +646,7 @@ entries:
     version: 1.2.0
   - apiVersion: v2
     appVersion: stable-6.0
-    created: "2026-12-01T06:30:22.058143418Z"
+    created: "2026-12-02T14:04:40.850089553Z"
     description: Varnish HTTP cache for Drupal on OpenShift (kube-httpcache)
     digest: 27128baf0e52916c30304192174cf5c43077cade0870338d1745d72bc63d7586
     name: varnish-drupal
@@ -645,7 +656,7 @@ entries:
     version: 1.1.0
   - apiVersion: v2
     appVersion: stable-4.0
-    created: "2026-12-01T06:30:22.057587714Z"
+    created: "2026-12-02T14:04:40.849583057Z"
     description: Varnish HTTP cache for Drupal on OpenShift (kube-httpcache)
     digest: 96ce24d5d00254c15e316dd22fc83ee0edc8a0b90d3317270e2dd38e348b48ac
     name: varnish-drupal
@@ -655,7 +666,7 @@ entries:
     version: 1.0.12
   - apiVersion: v2
     appVersion: stable-4.0
-    created: "2026-12-01T06:30:22.060965943Z"
+    created: "2026-12-02T14:04:40.853435077Z"
     description: Varnish HTTP cache for Drupal on OpenShift (kube-httpcache)
     digest: f7bd01053c3782f0e67447aeeaa0eb3e5d6c808f5d65a765f6d464f0604fc862
     name: varnish-drupal
@@ -665,7 +676,7 @@ entries:
     version: v1.0.11
   - apiVersion: v2
     appVersion: stable-4.0
-    created: "2026-12-01T06:30:22.060520222Z"
+    created: "2026-12-02T14:04:40.853001862Z"
     description: Varnish HTTP cache for Drupal on OpenShift (kube-httpcache)
     digest: bca8007a3b6fc4a3f2f6f89d532977877e2b1f034bf483a54d5c1afbe8cbdbef
     name: varnish-drupal
@@ -675,7 +686,7 @@ entries:
     version: v1.0.10
   - apiVersion: v2
     appVersion: stable-4.0
-    created: "2026-12-01T06:30:22.056453657Z"
+    created: "2026-12-02T14:04:40.849178498Z"
     description: Varnish HTTP cache for Drupal on OpenShift (kube-httpcache)
     digest: 59824d32e141bbea25d637f59eb35fa1330b47a8899d2cdaa0d0b102f4b4cffb
     name: varnish-drupal
@@ -685,7 +696,7 @@ entries:
     version: 1.0.10
   - apiVersion: v2
     appVersion: stable-4.0
-    created: "2026-12-01T06:30:22.065193542Z"
+    created: "2026-12-02T14:04:40.856422724Z"
     description: Varnish HTTP cache for Drupal on OpenShift (kube-httpcache)
     digest: 18b673e5b2130c3d87984c0930605bc22a058df69f8413a68c40df0099d95be2
     name: varnish-drupal
@@ -695,7 +706,7 @@ entries:
     version: v1.0.9
   - apiVersion: v2
     appVersion: stable-4.0
-    created: "2026-12-01T06:30:22.064772628Z"
+    created: "2026-12-02T14:04:40.8560591Z"
     description: Varnish HTTP cache for Drupal on OpenShift (kube-httpcache)
     digest: 7bfded0e9df162863a90023db970b24fcea3fd45603426289091e0911e077448
     name: varnish-drupal
@@ -705,7 +716,7 @@ entries:
     version: v1.0.8
   - apiVersion: v2
     appVersion: stable-4.0
-    created: "2026-12-01T06:30:22.064352565Z"
+    created: "2026-12-02T14:04:40.855681011Z"
     description: Varnish HTTP cache for Drupal on OpenShift (kube-httpcache)
     digest: 2b49219ea2b2d4ce856c71b1b8f334fdea53e0063277ed0f446c1e01cb52ed4b
     name: varnish-drupal
@@ -715,7 +726,7 @@ entries:
     version: v1.0.7
   - apiVersion: v2
     appVersion: stable-4.0
-    created: "2026-12-01T06:30:22.063903179Z"
+    created: "2026-12-02T14:04:40.855321713Z"
     description: Varnish HTTP cache for Drupal on OpenShift (kube-httpcache)
     digest: ac002bd4fd174ddf073613b1b102bdcc218939acf7ad70a6611efed152b79db9
     name: varnish-drupal
@@ -725,7 +736,7 @@ entries:
     version: v1.0.6
   - apiVersion: v2
     appVersion: stable-4.0
-    created: "2026-12-01T06:30:22.063425981Z"
+    created: "2026-12-02T14:04:40.854960329Z"
     description: Varnish HTTP cache for Drupal on OpenShift (kube-httpcache)
     digest: 67c29b290ec643a75df7976a2e751e31c18f61d1fb9b5070f00c5e5791aaaf80
     name: varnish-drupal
@@ -735,7 +746,7 @@ entries:
     version: v1.0.5
   - apiVersion: v2
     appVersion: stable-3.0
-    created: "2026-12-01T06:30:22.062848915Z"
+    created: "2026-12-02T14:04:40.854582206Z"
     description: Varnish HTTP cache for Drupal on OpenShift (kube-httpcache)
     digest: 1afec7cdcc2d3b422b74811c26a284d3222dca79e88e83e50e358ac4affabe96
     name: varnish-drupal
@@ -745,7 +756,7 @@ entries:
     version: v1.0.4
   - apiVersion: v2
     appVersion: stable-3.0
-    created: "2026-12-01T06:30:22.061804617Z"
+    created: "2026-12-02T14:04:40.854200784Z"
     description: Varnish HTTP cache for Drupal on OpenShift (kube-httpcache)
     digest: f72727553976e13ecfe764bf817d8ea8edb684187571044c975d422e789586aa
     name: varnish-drupal
@@ -755,7 +766,7 @@ entries:
     version: v1.0.3
   - apiVersion: v2
     appVersion: stable-3.0
-    created: "2026-12-01T06:30:22.06139539Z"
+    created: "2026-12-02T14:04:40.853824144Z"
     description: Varnish HTTP cache for Drupal on OpenShift (kube-httpcache)
     digest: 918b90a66aa514b03fc960e68dc1a8eb63bc602d9267c855a390faa7c34719df
     name: varnish-drupal
@@ -765,7 +776,7 @@ entries:
     version: v1.0.2
   - apiVersion: v2
     appVersion: stable-3.0
-    created: "2026-12-01T06:30:22.060109183Z"
+    created: "2026-12-02T14:04:40.852350356Z"
     description: Varnish HTTP cache for Drupal on OpenShift (kube-httpcache)
     digest: 56f5095b37124d0ed72c046d9cc4554988e187a3ef5a6e405202ccd1efd97916
     name: varnish-drupal
@@ -775,7 +786,7 @@ entries:
     version: v1.0.1
   - apiVersion: v2
     appVersion: stable-3.0
-    created: "2026-12-01T06:30:22.05968931Z"
+    created: "2026-12-02T14:04:40.851509453Z"
     description: Varnish HTTP cache for Drupal on OpenShift (kube-httpcache)
     digest: 83009e9a78ba83b01466fe193b9748d1a4b0990ba65b48f378f63cf654aae06e
     name: varnish-drupal
@@ -783,4 +794,4 @@ entries:
     urls:
     - https://City-of-Helsinki.github.io/coh-helm-repo/varnish-drupal/varnish-drupal-v1.0.0.tgz
     version: v1.0.0
-generated: "2026-12-01T06:30:22.003948566Z"
+generated: "2026-12-02T14:04:40.798104968Z"
